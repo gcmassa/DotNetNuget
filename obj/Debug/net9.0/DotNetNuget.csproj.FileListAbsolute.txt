@@ -1,0 +1,17 @@
+C:\Users\Giancarlo\programacao\DotNetNuget\bin\Debug\net9.0\DotNetNuget.exe
+C:\Users\Giancarlo\programacao\DotNetNuget\bin\Debug\net9.0\DotNetNuget.deps.json
+C:\Users\Giancarlo\programacao\DotNetNuget\bin\Debug\net9.0\DotNetNuget.runtimeconfig.json
+C:\Users\Giancarlo\programacao\DotNetNuget\bin\Debug\net9.0\DotNetNuget.dll
+C:\Users\Giancarlo\programacao\DotNetNuget\bin\Debug\net9.0\DotNetNuget.pdb
+C:\Users\Giancarlo\programacao\DotNetNuget\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Giancarlo\programacao\DotNetNuget\obj\Debug\net9.0\DotNetNuget.csproj.AssemblyReference.cache
+C:\Users\Giancarlo\programacao\DotNetNuget\obj\Debug\net9.0\DotNetNuget.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Giancarlo\programacao\DotNetNuget\obj\Debug\net9.0\DotNetNuget.AssemblyInfoInputs.cache
+C:\Users\Giancarlo\programacao\DotNetNuget\obj\Debug\net9.0\DotNetNuget.AssemblyInfo.cs
+C:\Users\Giancarlo\programacao\DotNetNuget\obj\Debug\net9.0\DotNetNuget.csproj.CoreCompileInputs.cache
+C:\Users\Giancarlo\programacao\DotNetNuget\obj\Debug\net9.0\DotNetNu.1A8BBC9C.Up2Date
+C:\Users\Giancarlo\programacao\DotNetNuget\obj\Debug\net9.0\DotNetNuget.dll
+C:\Users\Giancarlo\programacao\DotNetNuget\obj\Debug\net9.0\refint\DotNetNuget.dll
+C:\Users\Giancarlo\programacao\DotNetNuget\obj\Debug\net9.0\DotNetNuget.pdb
+C:\Users\Giancarlo\programacao\DotNetNuget\obj\Debug\net9.0\DotNetNuget.genruntimeconfig.cache
+C:\Users\Giancarlo\programacao\DotNetNuget\obj\Debug\net9.0\ref\DotNetNuget.dll
